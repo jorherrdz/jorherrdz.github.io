@@ -5,12 +5,24 @@ project:
 website:
   title: "Welcome"
   navbar:
+    background: primary
+    search: true # Making a search function
     left:
-      - href: index.qmd
-        text: Home
-      - courses.qmd
-      - href: additionalpages/hobbies.qmd
-        text: My Hobbies
+      - href: index.qmd 
+        text: " "
+        icon: house-door-fill
+      - courses.qmd #adding a webpage
+      - sidebar:hobbies
+    
+  sidebar:
+    - id: hobbies
+      title: "Hobbies"
+      style: "docked"
+      background: light
+      collapse-level: 2
+      contents: 
+        - additionalpages/soccer.qmd
+        - additionalpages/plants.qmd
 
 format:
   html:

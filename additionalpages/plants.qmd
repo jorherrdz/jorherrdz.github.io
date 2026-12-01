@@ -1,0 +1,6 @@
+---
+title: "plants"
+format: html
+---
+
+This is my plants hobby page

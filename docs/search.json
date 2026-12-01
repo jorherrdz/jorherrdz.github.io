@@ -14,6 +14,16 @@
     "text": "BSc Science at University of Alberta"
   },
   {
+    "objectID": "additionalpages/soccer.html",
+    "href": "additionalpages/soccer.html",
+    "title": "soccer",
+    "section": "",
+    "text": "This is my soccer hobby page",
+    "crumbs": [
+      "soccer"
+    ]
+  },
+  {
     "objectID": "courses.html",
     "href": "courses.html",
     "title": "courses",
@@ -21,10 +31,13 @@
     "text": "Here are some courses I have taken at UBC:\n\nSTAT 545A\nSTAT 545B\nMEDI 503"
   },
   {
-    "objectID": "additionalpages/hobbies.html",
-    "href": "additionalpages/hobbies.html",
-    "title": "Hobbies",
+    "objectID": "additionalpages/plants.html",
+    "href": "additionalpages/plants.html",
+    "title": "plants",
     "section": "",
-    "text": "I like to play soccer and football"
+    "text": "This is my plants hobby page",
+    "crumbs": [
+      "plants"
+    ]
   }
 ]
