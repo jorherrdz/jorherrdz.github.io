@@ -3,11 +3,14 @@ project:
   output-dir: docs
 
 website:
-  title: "Profesional website"
+  title: "Welcome"
   navbar:
     left:
       - href: index.qmd
         text: Home
+      - courses.qmd
+      - href: additionalpages/hobbies.qmd
+        text: My Hobbies
 
 format:
   html:

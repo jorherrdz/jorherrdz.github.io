@@ -1,11 +1,19 @@
 ---
-title: "jorherrdz.github.io"
+title: "Jorge Eduardo Hernandez Rodriguez"
+about:
+  template: jolla
+  image: images/headshot.jpeg
+  links:
+    - icon: github
+      text: Github
+      href: https://github.com/jorherrdz
+    
+    - icon: linkedIn
+      text: LinkedIn
+      href: https://github.com/jorherrdz
 ---
 
-This is a Quarto website.
+## Master student at UBC
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
-
-```{r}
-1 + 1
-```
+### Education
+* BSc Science at University of Alberta
