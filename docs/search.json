@@ -1,61 +1,24 @@
 [
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Jorge Eduardo Hernández Rodríguez",
+    "objectID": "Contactme.html",
+    "href": "Contactme.html",
+    "title": "Contact me",
     "section": "",
-    "text": "Master’s student in Experimental Medicine\nUniversity of British Columbia and BC Children’s Hospital Research Institute | Jan 2026 - Present"
+    "text": "I’d love to hear from you! Whether you have questions about my work, are interested in collaboration, or just want to connect, feel free to reach out. You can contact me directly through the form below.\n\nEMAIL\nContact Me\n\n\n\n\n\n\nNote\n\n\n\nPlease specify the subject and your contact information. Let 1-2 business day to have a response. I will contact you as soon as possible !\n\n\nTHANK YOU ! :)"
   },
   {
-    "objectID": "index.html#master-student-at-ubc",
-    "href": "index.html#master-student-at-ubc",
-    "title": "Jorge Eduardo Hernandez Rodriguez",
+    "objectID": "Researchprojects/labs/Shmulevitz lab.html",
+    "href": "Researchprojects/labs/Shmulevitz lab.html",
+    "title": "Antibody responses to 3 oncolytic reovirus variants",
     "section": "",
-    "text": "BSc Science at University of Alberta"
+    "text": "I had the opportunity to work under the supervision of Dr. Maya Shmulevitz as a summer student funded by the Alberta Innovates Scholarship I continued my project as my honours thesis.\nDuring my time here I was in charge of a project looking at the antibodies responses to 3 different oncolytic reovirus and genetically modified the virus receptor for the evasion of an immune response\nThe techniques I learned were:\n\nPCR and qPCR\nCloning\nVirus titration\nFlow cytometry\nTissue culture maintenance\nViral neutralization assays\nProtein modelling\n\nAs results I was able to present my findings in two undergraduate conferences and write my undergraduate honours thesis."
   },
   {
-    "objectID": "additionalpages/soccer.html",
-    "href": "additionalpages/soccer.html",
-    "title": "soccer",
+    "objectID": "Researchprojects/labs/Waskiewicz Lab.html",
+    "href": "Researchprojects/labs/Waskiewicz Lab.html",
+    "title": "Regulatory genes in hindbrain formation",
     "section": "",
-    "text": "This is my soccer hobby page",
-    "crumbs": [
-      "soccer"
-    ]
-  },
-  {
-    "objectID": "courses.html",
-    "href": "courses.html",
-    "title": "courses",
-    "section": "",
-    "text": "Here are some courses I have taken at UBC:\n\nSTAT 545A\nSTAT 545B\nMEDI 503"
-  },
-  {
-    "objectID": "additionalpages/plants.html",
-    "href": "additionalpages/plants.html",
-    "title": "plants",
-    "section": "",
-    "text": "This is my plants hobby page",
-    "crumbs": [
-      "plants"
-    ]
-  },
-  {
-    "objectID": "index.html#education",
-    "href": "index.html#education",
-    "title": "Jorge Eduardo Hernández Rodríguez",
-    "section": "Education",
-    "text": "Education\nBSc with honors in Immunology and Infection, University of Alberta | 2025"
-  },
-  {
-    "objectID": "courses/undergraduate_courses.html",
-    "href": "courses/undergraduate_courses.html",
-    "title": "Undergraduate courses",
-    "section": "",
-    "text": "IMIN 415: Advanced virology\nIMIN 452: Advanced immunology\nBIOCH 430: Biochemistry of eukaryotic cells: nucleic acids, proteins and metabolites\nIMIN 436: Topics in inflammation\nBIOCH 320: Protein structure and catalysis",
-    "crumbs": [
-      "Undergraduate courses"
-    ]
+    "text": "I had the opportunity to work under the supervision of Dr. Andrew Waskiewicz as a summer student and directed studies student during a school year\nDuring my time here I was in charge of a project looking at new genes implicated in the development of the hind-brain using a zebrafish model.\nThe techniques I learned were:\n\nPCR and qPCR\nin vitro mRNA synthesis\nin situ hybridization\nConfocal microscopy\nmRNA micro injection in zebrafish\nZebrafish handling\n\nAs results I was able to present my findings in two undergraduate conferences and write a report for the 398 directed studies committee."
   },
   {
     "objectID": "courses/Master courses.html",
@@ -66,6 +29,30 @@
     "crumbs": [
       "Master courses"
     ]
+  },
+  {
+    "objectID": "courses/Master courses.html#relevant-courses-during-my-masters-degree",
+    "href": "courses/Master courses.html#relevant-courses-during-my-masters-degree",
+    "title": "Master courses",
+    "section": "",
+    "text": "STAT 545A: This course focused in data manipulation and data visualization using R. The course integrated different assignments with real world data\nSTAT 545B: This course focused in data manipulation, function creation, package creation and website development using R. The course integrated different independent assignments.\nMEDI 502: This course focused in laboratory rotations to learn new techniques applicable for the thesis project. It also educated in part of a CIHR grant and review process.\nMEDI 503: This course focused on educating and training for those pursuing clinical, patient-oriented, and translational research. Critical review of research, study design , ethics and knowledge translation where the main topics covered.\nMICB 520A: This course focus in bacterial pathogenesis, making weekly student presentations on new research in this area\nMICB 520B: This course focus in immunology, virology and bacteriology, making weekly student presentations on new research in this area.",
+    "crumbs": [
+      "Master courses"
+    ]
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Jorge Eduardo Hernández Rodríguez",
+    "section": "",
+    "text": "Master’s student in Experimental Medicine\nUniversity of British Columbia and BC Children’s Hospital Research Institute | Jan 2026 - Present"
+  },
+  {
+    "objectID": "index.html#education",
+    "href": "index.html#education",
+    "title": "Jorge Eduardo Hernández Rodríguez",
+    "section": "Education",
+    "text": "Education\nBSc with honors in Immunology and Infection, University of Alberta | 2025"
   },
   {
     "objectID": "Aboutme.html",
@@ -82,118 +69,6 @@
     "text": "Here are other volunteering and community building activities I have participated\n\n\n\n\n\n\n\n\n\n\nOrganization\nRole\nMain activities\nYear\n\n\n\n\n\nExperimental Medicine Graduate Association\nEvents Team\nPlan and coordinate research days and activities that promote graduate connections\n2026-Present\n\n\n\nImmunology Graduate Association\nJournal club Lead\nPlan and coordinate journal clubs for immunology students at BC Children’s Hospital Research Institute\n2026- Present\n\n\n\nWeek of Welcome\nTours Lead\nOrganized tours and networking events for freshman undergraduates\n2024,2025\n\n\n\nUniversity of Alberta Biochemistry Association\nMentor\nMentor of 2 undergraduates beginning the biochemistry program at the university of Alberta\n2024\n\n\n\n\n*Table was made with Tables generator"
   },
   {
-    "objectID": "Otheractivities/Research projects/Sadarangani Lab.html",
-    "href": "Otheractivities/Research projects/Sadarangani Lab.html",
-    "title": "Antibody responses to COVID-19 vaccines in chidlren",
-    "section": "",
-    "text": "I joined Dr. Manish Sadarangani laboratory to complete a master’s in experimental medicine at the university of british columbia\nMy project is on the usage of minimal invasive methods to conduct immunological studies after vaccination in pediatric populations. My research focus in understanding the immune response of COVID-19 vaccines in children after multiple immunizations.\nT"
-  },
-  {
-    "objectID": "Otheractivities/index.html",
-    "href": "Otheractivities/index.html",
-    "title": "Research Projects",
-    "section": "",
-    "text": "Here are some research projects I have been involved since my undergrad:\n\n\n\n\nNo matching items"
-  },
-  {
-    "objectID": "Otheractivities/Research projects/Waskiewicz Lab.html",
-    "href": "Otheractivities/Research projects/Waskiewicz Lab.html",
-    "title": "Regulatory genes in hindbrain formation",
-    "section": "",
-    "text": "I had the opportunity to work under the supervision of Dr. Andrew Waskiewicz as a summer student and directed studies student during a school year\nDuring my time here I was in charge of a project looking at new genes implicated in the development of the hind-brain using a zebrafish model.\nThe techniques I learned were: * PCR and qPCR * in vitro mRNA synthesis * in situ hybridization * confocal microscopy * mRNA micro injection in zebrafish * zebrafish handling\nAs results I was able to present my findings in two undergraduate conferences and write a report for the 398 directed studies committee."
-  },
-  {
-    "objectID": "Otheractivities/Research projects/Shmulevitz lab.html",
-    "href": "Otheractivities/Research projects/Shmulevitz lab.html",
-    "title": "Antibody responses to 3 oncolytic reovirus variants",
-    "section": "",
-    "text": "I had the opportunity to work under the supervision of Dr. Maya Shmulevitz as a summer student funded by the Alberta Innovates Scholarship I continued my project as my honours thesis.\nDuring my time here I was in charge of a project looking at the antibodies responses to 3 different oncolytic reovirus and genetically modified the virus receptor for the evasion of an immune response\nThe techniques I learned were: * PCR and qPCR * cloning * virus titration * Flow cytometry * Tissue culture maintenance * Viral neutralization assays * Protein modelling\nAs results I was able to present my findings in two undergraduate conferences and write my undergraduate honours thesis."
-  },
-  {
-    "objectID": "Contactme.html",
-    "href": "Contactme.html",
-    "title": "Contact me",
-    "section": "",
-    "text": "I’d love to hear from you! Whether you have questions about my work, are interested in collaboration, or just want to connect, feel free to reach out. You can contact me directly through the form below.\n\nEMAIL\nContact Me\n\n\n\n\n\n\nNote\n\n\n\nPlease specify the subject and your contact information. Let 1-2 business day to have a response. I will contact you as soon as possible !\n\n\nTHANK YOU ! :)"
-  },
-  {
-    "objectID": "Research projects/Research projects/Shmulevitz lab.html",
-    "href": "Research projects/Research projects/Shmulevitz lab.html",
-    "title": "Antibody responses to 3 oncolytic reovirus variants",
-    "section": "",
-    "text": "I had the opportunity to work under the supervision of Dr. Maya Shmulevitz as a summer student funded by the Alberta Innovates Scholarship I continued my project as my honours thesis.\nDuring my time here I was in charge of a project looking at the antibodies responses to 3 different oncolytic reovirus and genetically modified the virus receptor for the evasion of an immune response\nThe techniques I learned were: * PCR and qPCR * cloning * virus titration * Flow cytometry * Tissue culture maintenance * Viral neutralization assays * Protein modelling\nAs results I was able to present my findings in two undergraduate conferences and write my undergraduate honours thesis."
-  },
-  {
-    "objectID": "Research projects/Research projects/Waskiewicz Lab.html",
-    "href": "Research projects/Research projects/Waskiewicz Lab.html",
-    "title": "Regulatory genes in hindbrain formation",
-    "section": "",
-    "text": "I had the opportunity to work under the supervision of Dr. Andrew Waskiewicz as a summer student and directed studies student during a school year\nDuring my time here I was in charge of a project looking at new genes implicated in the development of the hind-brain using a zebrafish model.\nThe techniques I learned were: * PCR and qPCR * in vitro mRNA synthesis * in situ hybridization * confocal microscopy * mRNA micro injection in zebrafish * zebrafish handling\nAs results I was able to present my findings in two undergraduate conferences and write a report for the 398 directed studies committee."
-  },
-  {
-    "objectID": "Research projects/Research projects/Sadarangani Lab.html",
-    "href": "Research projects/Research projects/Sadarangani Lab.html",
-    "title": "Antibody responses to COVID-19 vaccines in chidlren",
-    "section": "",
-    "text": "I joined Dr. Manish Sadarangani laboratory to complete a master’s in experimental medicine at the university of british columbia\nMy project is on the usage of minimal invasive methods to conduct immunological studies after vaccination in pediatric populations. My research focus in understanding the immune response of COVID-19 vaccines in children after multiple immunizations.\nThe techniques I have learned: * ELISA * Antibody kinetics modelling * Data management and manipulation"
-  },
-  {
-    "objectID": "Research projects/index.html",
-    "href": "Research projects/index.html",
-    "title": "Research Projects",
-    "section": "",
-    "text": "Here are some research projects I have been involved since my undergrad:\n\n\n\n\nNo matching items"
-  },
-  {
-    "objectID": "Researchprojects/index.html",
-    "href": "Researchprojects/index.html",
-    "title": "Research Projects",
-    "section": "",
-    "text": "Here are some research projects I have been involved since my undergrad:\n\n\n\n\n\n\n\n\n\n\nAntibody responses to 3 oncolytic reovirus variants\n\n\n\nVirology\n\nReovirus research\n\n\n\n\n\n\n\n\n\n\n\nShmulevitz Lab\n\n\n\n\n\n\n\n\n\n\n\n\nAntibody responses to COVID-19 vaccines in children\n\n\n\nInfectious Diseases\n\nCOVID-19 research\n\n\n\n\n\n\n\n\n\n\n\nSadarangani Lab\n\n\n\n\n\n\n\n\n\n\n\n\nRegulatory genes in hindbrain formation\n\n\n\nGenetics\n\nZebrafish research\n\n\n\n\n\n\n\n\n\n\n\nWaskiewicz Lab\n\n\n\n\n\nNo matching items"
-  },
-  {
-    "objectID": "Researchprojects/Research projects/Sadarangani Lab.html",
-    "href": "Researchprojects/Research projects/Sadarangani Lab.html",
-    "title": "Antibody responses to COVID-19 vaccines in chidlren",
-    "section": "",
-    "text": "I joined Dr. Manish Sadarangani laboratory to complete a master’s in experimental medicine at the university of british columbia\nMy project is on the usage of minimal invasive methods to conduct immunological studies after vaccination in pediatric populations. My research focus in understanding the immune response of COVID-19 vaccines in children after multiple immunizations.\nThe techniques I have learned: * ELISA * Antibody kinetics modelling * Data management and manipulation"
-  },
-  {
-    "objectID": "Researchprojects/Research projects/Waskiewicz Lab.html",
-    "href": "Researchprojects/Research projects/Waskiewicz Lab.html",
-    "title": "Regulatory genes in hindbrain formation",
-    "section": "",
-    "text": "I had the opportunity to work under the supervision of Dr. Andrew Waskiewicz as a summer student and directed studies student during a school year\nDuring my time here I was in charge of a project looking at new genes implicated in the development of the hind-brain using a zebrafish model.\nThe techniques I learned were: * PCR and qPCR * in vitro mRNA synthesis * in situ hybridization * confocal microscopy * mRNA micro injection in zebrafish * zebrafish handling\nAs results I was able to present my findings in two undergraduate conferences and write a report for the 398 directed studies committee."
-  },
-  {
-    "objectID": "Researchprojects/Research projects/Shmulevitz lab.html",
-    "href": "Researchprojects/Research projects/Shmulevitz lab.html",
-    "title": "Antibody responses to 3 oncolytic reovirus variants",
-    "section": "",
-    "text": "I had the opportunity to work under the supervision of Dr. Maya Shmulevitz as a summer student funded by the Alberta Innovates Scholarship I continued my project as my honours thesis.\nDuring my time here I was in charge of a project looking at the antibodies responses to 3 different oncolytic reovirus and genetically modified the virus receptor for the evasion of an immune response\nThe techniques I learned were: * PCR and qPCR * cloning * virus titration * Flow cytometry * Tissue culture maintenance * Viral neutralization assays * Protein modelling\nAs results I was able to present my findings in two undergraduate conferences and write my undergraduate honours thesis."
-  },
-  {
-    "objectID": "Researchprojects/labs/Sadarangani Lab.html",
-    "href": "Researchprojects/labs/Sadarangani Lab.html",
-    "title": "Antibody responses to COVID-19 vaccines in children",
-    "section": "",
-    "text": "I joined Dr. Manish Sadarangani laboratory to complete a master’s in experimental medicine at the university of british columbia\nMy project is on the usage of minimal invasive methods to conduct immunological studies after vaccination in pediatric populations. My research focus in understanding the immune response of COVID-19 vaccines in children after multiple immunizations.\nThe techniques I have learned:\n\nELISA\nAntibody kinetics modelling\nData management and manipulation\n\nI have presented my research in the experimental medicine research expo 2026 hosted in Vancouver."
-  },
-  {
-    "objectID": "Researchprojects/labs/Waskiewicz Lab.html",
-    "href": "Researchprojects/labs/Waskiewicz Lab.html",
-    "title": "Regulatory genes in hindbrain formation",
-    "section": "",
-    "text": "I had the opportunity to work under the supervision of Dr. Andrew Waskiewicz as a summer student and directed studies student during a school year\nDuring my time here I was in charge of a project looking at new genes implicated in the development of the hind-brain using a zebrafish model.\nThe techniques I learned were:\n\nPCR and qPCR\nin vitro mRNA synthesis\nin situ hybridization\nConfocal microscopy\nmRNA micro injection in zebrafish\nZebrafish handling\n\nAs results I was able to present my findings in two undergraduate conferences and write a report for the 398 directed studies committee."
-  },
-  {
-    "objectID": "Researchprojects/labs/Shmulevitz lab.html",
-    "href": "Researchprojects/labs/Shmulevitz lab.html",
-    "title": "Antibody responses to 3 oncolytic reovirus variants",
-    "section": "",
-    "text": "I had the opportunity to work under the supervision of Dr. Maya Shmulevitz as a summer student funded by the Alberta Innovates Scholarship I continued my project as my honours thesis.\nDuring my time here I was in charge of a project looking at the antibodies responses to 3 different oncolytic reovirus and genetically modified the virus receptor for the evasion of an immune response\nThe techniques I learned were:\n\nPCR and qPCR\nCloning\nVirus titration\nFlow cytometry\nTissue culture maintenance\nViral neutralization assays\nProtein modelling\n\nAs results I was able to present my findings in two undergraduate conferences and write my undergraduate honours thesis."
-  },
-  {
     "objectID": "Otheractivities.html#volunteering-activities",
     "href": "Otheractivities.html#volunteering-activities",
     "title": "Other Activities",
@@ -208,6 +83,16 @@
     "text": "Hobbies\n\nOne of my favorite activities is to play and watch football (soccer), my favorite team is Real Madrid so reach out in case you want to see a game together\nI also love to cook, take care of plants and go for a hike."
   },
   {
+    "objectID": "courses/undergraduate_courses.html",
+    "href": "courses/undergraduate_courses.html",
+    "title": "Undergraduate courses",
+    "section": "",
+    "text": "IMIN 415: Advanced virology\nIMIN 452: Advanced immunology\nBIOCH 430: Biochemistry of eukaryotic cells: nucleic acids, proteins and metabolites\nIMIN 436: Topics in inflammation\nBIOCH 320: Protein structure and catalysis",
+    "crumbs": [
+      "Undergraduate courses"
+    ]
+  },
+  {
     "objectID": "courses/undergraduate_courses.html#relevant-courses-during-my-undergraduate-degree",
     "href": "courses/undergraduate_courses.html#relevant-courses-during-my-undergraduate-degree",
     "title": "Undergraduate courses",
@@ -218,13 +103,17 @@
     ]
   },
   {
-    "objectID": "courses/Master courses.html#relevant-courses-during-my-masters-degree",
-    "href": "courses/Master courses.html#relevant-courses-during-my-masters-degree",
-    "title": "Master courses",
+    "objectID": "Researchprojects/labs/Sadarangani Lab.html",
+    "href": "Researchprojects/labs/Sadarangani Lab.html",
+    "title": "Antibody responses to COVID-19 vaccines in children",
     "section": "",
-    "text": "STAT 545A: This course focused in data manipulation and data visualization using R. The course integrated different assignments with real world data\nSTAT 545B: This course focused in data manipulation, function creation, package creation and website development using R. The course integrated different independent assignments.\nMEDI 502: This course focused in laboratory rotations to learn new techniques applicable for the thesis project. It also educated in part of a CIHR grant and review process.\nMEDI 503: This course focused on educating and training for those pursuing clinical, patient-oriented, and translational research. Critical review of research, study design , ethics and knowledge translation where the main topics covered.\nMICB 520A: This course focus in bacterial pathogenesis, making weekly student presentations on new research in this area\nMICB 520B: This course focus in immunology, virology and bacteriology, making weekly student presentations on new research in this area.",
-    "crumbs": [
-      "Master courses"
-    ]
+    "text": "I joined Dr. Manish Sadarangani laboratory to complete a master’s in experimental medicine at the university of british columbia\nMy project is on the usage of minimal invasive methods to conduct immunological studies after vaccination in pediatric populations. My research focus in understanding the immune response of COVID-19 vaccines in children after multiple immunizations.\nThe techniques I have learned:\n\nELISA\nAntibody kinetics modelling\nData management and manipulation\n\nI have presented my research in the experimental medicine research expo 2026 hosted in Vancouver."
+  },
+  {
+    "objectID": "Researchprojects/index.html",
+    "href": "Researchprojects/index.html",
+    "title": "Research Projects",
+    "section": "",
+    "text": "Here are some research projects I have been involved since my undergrad:\n\n\n\n\n\n\n\n\n\n\nAntibody responses to 3 oncolytic reovirus variants\n\n\n\nVirology\n\nReovirus research\n\n\n\n\n\n\n\n\n\n\n\nShmulevitz Lab\n\n\n\n\n\n\n\n\n\n\n\n\nAntibody responses to COVID-19 vaccines in children\n\n\n\nInfectious Diseases\n\nCOVID-19 research\n\n\n\n\n\n\n\n\n\n\n\nSadarangani Lab\n\n\n\n\n\n\n\n\n\n\n\n\nRegulatory genes in hindbrain formation\n\n\n\nGenetics\n\nZebrafish research\n\n\n\n\n\n\n\n\n\n\n\nWaskiewicz Lab\n\n\n\n\n\nNo matching items"
   }
 ]
