@@ -1,0 +1,29 @@
+---
+title: "Other Activities"
+format: html
+---
+
+
+## Volunteering activities
+Here are other volunteering and community building activities I have participated
+
+
+
+ | Organization                                   | Role              | Main activities                                                                                       | Year          |   |
+|------------------------------------------------|-------------------|-------------------------------------------------------------------------------------------------------|---------------|---|
+| Experimental Medicine  Graduate Association   | Events Team       | Plan and coordinate research days and  activities that promote graduate connections                   | 2026-Present  |   |
+| Immunology Graduate Association                 | Journal club Lead | Plan and coordinate journal clubs for immunology students at BC Children's Hospital Research Institute | 2026- Present |   |
+| Week of Welcome                                | Tours Lead        | Organized tours and networking events for freshman undergraduates                                     | 2024,2025     |   |
+| University of Alberta Biochemistry Association | Mentor            | Mentor of 2 undergraduates beginning the biochemistry  program at the university of Alberta           | 2024          |   |
+
+
+
+*Table was made with [Tables generator](https://www.tablesgenerator.com/markdown_tables)
+
+
+## Hobbies
+
+- One of my favorite activities is to play and watch football (soccer), my favorite team is Real Madrid so reach out in case you want to see a game together 
+
+- I also love to cook, take care of plants and go for a hike.
+

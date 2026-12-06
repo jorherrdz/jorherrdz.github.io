@@ -1,0 +1,25 @@
+---
+title: "Antibody responses to COVID-19 vaccines in children"
+lab: Sadarangani Lab
+format: html
+categories: 
+  - Infectious Diseases
+  - COVID-19 research
+image: "images/covid.png"
+---
+
+I joined Dr. Manish Sadarangani laboratory to complete a master's in experimental medicine at the university of british columbia
+
+My project is on the usage of minimal invasive methods to conduct immunological studies after vaccination in pediatric populations. My research focus in understanding the immune response of COVID-19 vaccines in children after multiple immunizations.
+
+The techniques I have learned:
+
+- ELISA
+
+- Antibody kinetics modelling
+
+- Data management and manipulation
+
+I have presented my research in the experimental medicine research expo 2026 hosted in Vancouver.
+
+![](images/covid.png)

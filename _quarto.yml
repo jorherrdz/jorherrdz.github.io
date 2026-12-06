@@ -3,26 +3,34 @@ project:
   output-dir: docs
 
 website:
-  title: "Welcome"
+  title: "Jorge Eduardo Hernández Rodríguez"
+  favicon: images/favicon.png
+  
   navbar:
     background: primary
     search: true # Making a search function
+    
     left:
       - href: index.qmd 
-        text: " "
-        icon: house-door-fill
-      - courses.qmd #adding a webpage
-      - sidebar:hobbies
-    
+        text: Home
+      - href: Aboutme.qmd
+        text: "About me"
+      - Researchprojects/index.qmd
+      - sidebar:courses
+      - href: Otheractivities.qmd
+        text: "Other Activities"
+      - href: Contactme.qmd
+        text: "Contact me"
+
   sidebar:
-    - id: hobbies
-      title: "Hobbies"
+    - id: courses
+      title: "Courses"
       style: "docked"
       background: light
       collapse-level: 2
       contents: 
-        - additionalpages/soccer.qmd
-        - additionalpages/plants.qmd
+        - courses/Master courses.qmd
+        - courses/undergraduate_courses.qmd
 
 format:
   html:

@@ -1,0 +1,20 @@
+---
+title: "Contact me"
+format: html
+---
+
+I’d love to hear from you! Whether you have questions about my work, are interested in collaboration, or just want to connect, feel free to reach out. You can contact me directly through the form below.
+
+### EMAIL
+
+[Contact Me](mailto:jhernan1@student.ubc.ca?subject=Hello){.btn .btn-primary}
+
+::: {.callout-note}
+Please specify the subject and your contact information. Let 1-2 business day to have a response. I will contact you as soon as possible !
+:::
+
+
+
+
+
+THANK YOU ! :)

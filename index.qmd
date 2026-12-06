@@ -1,5 +1,5 @@
 ---
-title: "Jorge Eduardo Hernandez Rodriguez"
+title: "Jorge Eduardo Hernández Rodríguez"
 about:
   template: jolla
   image: images/headshot.jpeg
@@ -8,12 +8,16 @@ about:
       text: Github
       href: https://github.com/jorherrdz
     
-    - icon: linkedIn
+    - icon: linkedin
       text: LinkedIn
-      href: https://github.com/jorherrdz
+      href: www.linkedin.com/in/jorge-hernandez-rodriguez
+
 ---
 
-## Master student at UBC
+*Master's student in Experimental Medicine*
 
-### Education
-* BSc Science at University of Alberta
+University of British Columbia and BC Children's Hospital Research Institute | Jan 2026 - Present
+
+## Education
+
+BSc with honors in Immunology and Infection, University of Alberta | 2025

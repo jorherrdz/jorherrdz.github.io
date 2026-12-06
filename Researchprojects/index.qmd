@@ -1,0 +1,17 @@
+---
+title: "Research Projects"
+listing:
+  - id: ehr
+    max-description-length: 150
+    image-height: 150px
+    fields: [title, image, lab, categories, description]
+    contents: labs
+    type: default
+    grid-item-border: true
+    categories: true
+---
+
+Here are some research projects I have been involved since my undergrad:
+
+::: {#ehr}
+:::

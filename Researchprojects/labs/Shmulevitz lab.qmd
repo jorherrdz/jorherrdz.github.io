@@ -1,0 +1,33 @@
+---
+title: "Antibody responses to 3 oncolytic reovirus variants"
+lab: Shmulevitz Lab
+format: html
+categories: 
+  - Virology
+  - Reovirus research
+image: "images/reovirus.jpeg"
+---
+
+I had the opportunity to work under the supervision of Dr. Maya Shmulevitz as a summer student funded by the Alberta Innovates Scholarship I continued my project as my honours thesis.
+
+During my time here I was in charge of a project looking at the antibodies responses to 3 different oncolytic reovirus and genetically modified the virus receptor for the evasion of an immune response
+
+The techniques I learned were:
+
+- PCR and qPCR
+
+- Cloning
+
+- Virus titration
+
+- Flow cytometry
+
+- Tissue culture maintenance
+
+- Viral neutralization assays
+
+- Protein modelling
+
+As results I was able to present my findings in two undergraduate conferences and write my undergraduate honours thesis.
+
+![](images/reo.png)

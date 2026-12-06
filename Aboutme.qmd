@@ -1,0 +1,20 @@
+---
+title: "About me"
+format: html
+---
+
+I'm a second year master student at the University of British Columbia, at the BC Children's Hospital Research Institute. My research focus on using and improving dried blood spots for immunological surveillance of different pathogens.
+
+![](images/aboutmeimage.png)
+
+### News & Announcements
+
+- I'm a recipient of the Experimental medicine entrance scholarship to start my studies at the Vaccine Evaluation Center at BC Children's Hospital.
+
+- I was awards the best poster presentation in biomedical research in the Experimental Medicine Research Expo 2026, hosted at Robson square UBC.
+
+### In a Nutshell: What I'm doing
+
+- I am conducting a project that involves the analysis of immune responses to COVID-19 vaccination in children and young adults.
+
+- I am optimizing immunological techniques for the analysis of the immune response with minimally invasive sampling methods.

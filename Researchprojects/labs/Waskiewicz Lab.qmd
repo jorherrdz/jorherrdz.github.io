@@ -1,0 +1,31 @@
+---
+title: "Regulatory genes in hindbrain formation"
+lab: Waskiewicz Lab
+format: html
+categories: 
+  - Genetics
+  - Zebrafish research
+image: "images/zebrafish.jpeg"
+---
+
+I had the opportunity to work under the supervision of Dr. Andrew Waskiewicz as a summer student and directed studies student during a school year
+
+During my time here I was in charge of a project looking at new genes implicated in the development of the hind-brain using a zebrafish model.
+
+The techniques I learned were:
+
+- PCR and qPCR
+
+- in vitro mRNA synthesis
+
+- in situ hybridization
+
+- Confocal microscopy
+
+- mRNA micro injection in zebrafish
+
+- Zebrafish handling
+
+As results I was able to present my findings in two undergraduate conferences and write a report for the 398 directed studies committee.
+
+![](images/zebra.png)

@@ -1,0 +1,20 @@
+---
+title: "Master courses"
+format: html
+---
+
+## Relevant Courses during my master's degree
+
+##### University of British Columbia
+
+- [**STAT 545A**](https://ubc-stat.github.io/stat545/): This course focused in data manipulation and data visualization using R. The course integrated different assignments with real world data
+
+- [**STAT 545B**](https://ubc-stat.github.io/stat545/): This course focused in data manipulation, function creation, package creation and website development using R. The course integrated different independent assignments.
+
+- [**MEDI 502**](https://vancouver.calendar.ubc.ca/course-descriptions/courses/mediv-502-experimental-medicine-methodology): This course focused in laboratory rotations to learn new techniques applicable for the thesis project. It also educated in part of a CIHR grant and review process.
+
+- [**MEDI 503**](https://vancouver.calendar.ubc.ca/course-descriptions/courses/mediv-503-introduction-clinical-patient-oriented-and-translational-research): This course focused on educating and training for those pursuing clinical, patient-oriented, and translational research. Critical review of research, study design , ethics and knowledge translation where the main topics covered.
+
+- [**MICB 520A**](https://vancouver.calendar.ubc.ca/course-descriptions/courses/micbv-520-topics-microbiology-immunology-and-virology): This course focus in bacterial pathogenesis, making weekly student presentations on new research in this area
+
+- [**MICB 520B**](https://vancouver.calendar.ubc.ca/course-descriptions/courses/micbv-520-topics-microbiology-immunology-and-virology): This course focus in immunology, virology and bacteriology, making weekly student presentations on new research in this area.

@@ -1,0 +1,18 @@
+---
+title: "Undergraduate courses"
+format: html
+---
+
+## Relevant Courses during my undergraduate degree
+
+##### University of Alberta
+
+- IMIN 415: Advanced virology
+
+- IMIN 452: Advanced immunology
+
+- BIOCH 430: Biochemistry of eukaryotic cells: nucleic acids, proteins and metabolites
+
+- IMIN 436: Topics in inflammation
+
+- BIOCH 320: Protein structure and catalysis

@@ -1,6 +1,0 @@
----
-title: "soccer"
-format: html
----
-
-This is my soccer hobby page
